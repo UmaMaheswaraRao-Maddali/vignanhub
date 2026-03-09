@@ -1,0 +1,5 @@
+{
+  "name": "VignanHub",
+  "description": "A comprehensive student utility app for Vignan University, consolidating payments, mess menus, transport schedules, and portal access into a single mobile-first experience. Features an AI Assistant for instant campus information.",
+  "requestFramePermissions": []
+}
